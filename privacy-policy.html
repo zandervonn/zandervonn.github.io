@@ -42,14 +42,15 @@
                     <h1>Privacy policy</h1>
                     <p class="lede">
                         Cosmic Clash uses online services for leaderboards, purchases,
-                        and ads. Optional gameplay analytics stays off unless Apple’s
-                        tracking permission is authorized.
+                        advertising, and gameplay analytics on Android and iOS.
+                        You can <a href="#account-deletion">request deletion of your
+                        online player data</a> from the game or by email.
                     </p>
                 </div>
                 <dl class="policy-meta">
                     <div>
                         <dt>Effective</dt>
-                        <dd><time datetime="2026-09-01">September 1, 2026</time></dd>
+                        <dd><time datetime="2026-12-23">December 23, 2026</time></dd>
                     </div>
                     <div>
                         <dt>Data controller</dt>
@@ -73,6 +74,7 @@
                         <a href="#uses">Why we process it</a>
                         <a href="#providers">Service providers</a>
                         <a href="#choices">Your choices</a>
+                        <a href="#account-deletion">Request account deletion</a>
                         <a href="#retention">Retention</a>
                         <a href="#transfers">Transfers &amp; security</a>
                         <a href="#children">Children</a>
@@ -87,7 +89,7 @@
                     <p class="section-kicker">The short version</p>
                     <h2>Overview</h2>
                     <p>
-                        Cosmic Clash can be played when optional gameplay analytics is off.
+                        Cosmic Clash can be played when gameplay analytics is off.
                         Some connected features—such as online leaderboards, ads, and in-app
                         purchases—need network services to work. Those services process only
                         the data needed for their features, measurement, security, and legal
@@ -119,7 +121,8 @@
                             game can identify a returning player and operate its leaderboards.
                             Unity may process a Unity Player ID, session and access tokens, IP
                             address, generated display name, leaderboard scores, ranks, and
-                            service logs.
+                            service logs. Other players can see your leaderboard name, score,
+                            and rank on the online boards.
                         </p>
                         <p>
                             On Apple devices, you may also use Game Center. When Game Center
@@ -132,13 +135,17 @@
                     </div>
 
                     <div class="data-group">
-                        <h3>Optional gameplay analytics</h3>
+                        <h3>Gameplay analytics</h3>
                         <p>
-                            Unity Analytics starts only when the current Apple App Tracking
-                            Transparency (ATT) status is authorized and no deletion request is
-                            pending. Analytics may include IP address, Unity player and installation
-                            identifiers, IDFV, session, platform, and device information together
-                            with these game events:
+                            On Android, Unity gameplay analytics starts by default when the
+                            service is available. The game's online-data deletion control turns
+                            it off on that installation. Google's regional ad privacy choices
+                            apply to ads separately. On iOS, gameplay analytics starts only when
+                            Apple’s App Tracking Transparency (ATT) status is authorized and no
+                            deletion request is pending. Analytics may include IP address and
+                            approximate location derived from it, Unity player and installation
+                            identifiers, the Apple identifier for vendors on iOS, and session,
+                            platform, and device information, along with these game events.
                         </p>
                         <ul>
                             <li>run starts and completions, duration, score, launches, merges, combos, and highest planet;</li>
@@ -166,11 +173,14 @@
                     <div class="data-group">
                         <h3>Purchases</h3>
                         <p>
-                            Apple processes payments through the App Store. Cosmic Clash and
-                            Unity IAP process the product identifier, purchase outcome, localized
-                            price and currency, storefront information, and receipt or transaction
-                            data needed to validate, grant, and restore purchases. We do not receive
-                            your full payment-card number.
+                            Google processes payments through Google Play on Android, and Apple
+                            processes payments through the App Store on iOS. Cosmic Clash and
+                            Unity IAP handle purchase history and information such as the product
+                            identifier, purchase result, localized price and currency, storefront,
+                            and purchase token or receipt to validate, grant, and restore
+                            purchases. Unity IAP may also collect SDK diagnostics and device or
+                            app identifiers to operate and measure the service. Your payment
+                            provider handles your payment-card details.
                         </p>
                     </div>
 
@@ -205,12 +215,12 @@
                         <li><strong>Provide the game:</strong> authenticate a player, operate leaderboards, fulfill and restore purchases, and deliver requested ad rewards.</li>
                         <li><strong>Keep services reliable:</strong> diagnose failures, secure online accounts, prevent abuse, fraud, accidental rewards, and invalid ad traffic.</li>
                         <li><strong>Improve Cosmic Clash:</strong> when analytics is authorized, understand balance, progression, difficulty, economy, usability, ads, and experiments.</li>
-                        <li><strong>Serve and measure ads:</strong> show contextual, limited, or personalized ads as allowed by your ATT, Google privacy choices, region, and device settings.</li>
+                        <li><strong>Serve and measure ads</strong> in contextual, limited, or personalized form based on your Google ad privacy choices, region, device settings, and ATT permission on iOS.</li>
                         <li><strong>Meet legal obligations:</strong> maintain transaction records, respond to valid requests, and protect legal rights.</li>
                     </ul>
                     <p>
                         Where applicable law requires consent, we rely on your consent for
-                        optional analytics, tracking, and personalized advertising. For essential
+                        analytics, tracking, and personalized advertising. For essential
                         game and transaction services, we rely on performing the service you
                         requested, our legitimate interests in operating and securing the game,
                         and legal obligations as applicable in your region.
@@ -223,7 +233,7 @@
                     <div class="provider-list">
                         <div>
                             <h3>Unity</h3>
-                            <p>Authentication, player names, leaderboards, optional analytics, Cloud Code used by deletion workflows, and Unity IAP integration.</p>
+                            <p>Authentication, player names, leaderboards, gameplay analytics, Cloud Code used by deletion workflows, and Unity IAP integration.</p>
                             <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity game-player privacy policy <span aria-hidden="true">↗</span></a>
                         </div>
                         <div>
@@ -233,8 +243,8 @@
                         </div>
                         <div>
                             <h3>Google</h3>
-                            <p>Ad delivery, ad measurement, rewarded ads, fraud prevention, and regional ad-consent choices through AdMob and UMP.</p>
-                            <a href="https://developers.google.com/admob/unity/privacy/data-disclosure">Mobile Ads data disclosure <span aria-hidden="true">&#8599;</span></a><br>
+                            <p>Google Play distribution and purchases on Android, plus ad delivery, measurement, rewarded ads, fraud prevention, and regional ad privacy choices through AdMob and UMP.</p>
+                            <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google Play Mobile Ads data disclosure <span aria-hidden="true">&#8599;</span></a><br>
                             <a href="https://policies.google.com/privacy">Google privacy policy <span aria-hidden="true">↗</span></a>
                         </div>
                         <div>
@@ -265,7 +275,7 @@
                         <div>
                             <h3>Apple tracking permission</h3>
                             <p>
-                                ATT is Cosmic Clash’s gate for both optional gameplay analytics
+                                On iOS, ATT is Cosmic Clash’s gate for both gameplay analytics
                                 and cross-company ad tracking treatment. If ATT is denied or
                                 restricted, gameplay analytics stays off and the app does not
                                 authorize personalized tracking treatment. You can change ATT in
@@ -275,50 +285,50 @@
                         <div>
                             <h3>Google ad privacy choices</h3>
                             <p>
-                                Google’s User Messaging Platform (UMP) is a separate regional
-                                consent system. When Google requires an options form, you can reopen
-                                it from <strong>Settings → Privacy &amp; Data → Ad Privacy Choices</strong>.
-                            </p>
-                        </div>
-                        <div>
-                            <h3>Delete Analytics Data</h3>
-                            <p>
-                                This turns off future gameplay analytics on that installation and
-                                sends Unity a request to delete analytics associated with the
-                                current player. The app keeps analytics off so an offline retry is
-                                not cancelled. Unity says a player deletion request may take up to
-                                30 days to complete.
-                            </p>
-                        </div>
-                        <div>
-                            <h3>Delete Online Account</h3>
-                            <p>
-                                This action is intended to request analytics deletion, remove the
-                                current player’s entries from all live Cosmic Clash Unity
-                                leaderboards, delete the Unity Authentication account, clear local
-                                ranked score history, and disable online score uploads.
-                            </p>
-                            <div class="policy-callout policy-callout-warning">
-                                <strong>Current limitation</strong>
-                                <p>
-                                    As of the effective date, the production server component needed
-                                    to complete the automated Unity account and leaderboard deletion
-                                    has not been enabled and verified. Do not assume an in-game request
-                                    completed unless the game explicitly confirms success. If it
-                                    cannot finish, score uploads remain paused and you should email
-                                    <a href="mailto:zandervonn@gmail.com">zandervonn@gmail.com</a>.
-                                </p>
-                            </div>
-                            <p>
-                                This action does not delete coins, purchased benefits, Apple Game
-                                Center scores, archived leaderboard data, or App Store purchase
-                                history. Apple controls its records under your Apple Account.
-                                Enabling online scores later may create or link a new Unity player;
-                                a prior analytics-deletion choice remains in effect on that
-                                installation.
+                                Google’s User Messaging Platform (UMP) presents ad privacy
+                                choices where Google requires them. Your device’s advertising
+                                settings also affect the use of advertising identifiers.
                             </p>
                         </div>
                     </div>
+                </section>
+
+                <section id="account-deletion">
+                    <h2>Request Cosmic Clash account and data deletion</h2>
+                    <p>
+                        To request deletion of the online player account for Cosmic Clash
+                        (listed as The Cosmic Clash on Google Play), email
+                        <a href="mailto:zandervonn@gmail.com?subject=Cosmic%20Clash%20account%20deletion">zandervonn@gmail.com</a>
+                        with the subject <strong>Cosmic Clash account deletion</strong>.
+                        You can use email even if you have uninstalled the game. Include the
+                        platform you played on and, if you know it, the name shown on the
+                        leaderboard. We may ask for details to identify the right player.
+                    </p>
+                    <p>
+                        In the game, go to <strong>Settings → Privacy &amp; Data → Delete Online Data</strong>
+                        and choose <strong>Confirm Permanent Deletion</strong>. The game turns
+                        off gameplay analytics on that installation, pauses online score
+                        uploads, and tries to request analytics deletion from Unity. It then
+                        asks the server to remove the Unity player account and live Cosmic
+                        Clash leaderboard entries. Local ranked score history is cleared
+                        after the server confirms the deletion. Unity says an analytics
+                        deletion request may take up to 30 days to complete.
+                    </p>
+                    <p>
+                        If the game cannot confirm that it removed your online player data,
+                        use the email link above to follow up. Score uploads stay paused on
+                        that installation while the request is pending. If you later enable
+                        online scores, the game may create or link a new Unity player.
+                    </p>
+                    <p>
+                        Coins and purchased benefits stay on your device. Apple and Google
+                        retain their own purchase records under their respective policies,
+                        and Apple manages Game Center records. The in-game action removes
+                        live leaderboard entries when the server confirms success. For
+                        archived scores or other data, describe what you want deleted in your
+                        email. See <a href="#retention">Retention</a> for timelines and records
+                        that may be kept.
+                    </p>
                 </section>
 
                 <section id="retention">
