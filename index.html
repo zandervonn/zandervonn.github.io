@@ -117,10 +117,9 @@
     input,textarea { width: 100%; border: 0; border-bottom: 1px solid rgba(241,239,231,.32); border-radius: 0; padding: .9rem 0; outline: 0; background: transparent; color: var(--bone); font: 400 1rem/1.4 var(--mono); }
     textarea { resize: vertical; }
     input:focus,textarea:focus { border-bottom-color: var(--solar); }
-    .form-row { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: end; }
     form button { border: 0; padding: 1rem 1.2rem; background: var(--solar); color: var(--ink); cursor: pointer; font: 500 .68rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-    .form-note,.support-note,.support-direct { margin: 0; color: rgba(241,239,231,.58); font: 400 .68rem/1.55 var(--mono); }
-    .form-note a,.support-direct a { color: var(--bone); }
+    .support-note,.support-direct { margin: 0; color: rgba(241,239,231,.58); font: 400 .68rem/1.55 var(--mono); }
+    .support-direct a { color: var(--bone); }
     .support-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
     .support-field { display: grid; gap: .2rem; }
     .support-message { grid-column: 1 / -1; }
@@ -147,7 +146,7 @@
       .access-panel { min-height: auto; padding: 3rem 0; }
       .download-rail>.access-panel:first-child { padding-bottom: 1.25rem; }
       .download-rail>#android { padding-top: 1.25rem; }
-      .support-fields,.form-row { grid-template-columns: 1fr; }
+      .support-fields { grid-template-columns: 1fr; }
       .support-message { grid-column: auto; }
       footer { flex-direction: column; }
     }
@@ -349,19 +348,9 @@
       </article>
       <article id="android" class="access-panel reveal">
         <span class="panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9h12v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9Z"></path><path d="m8 5-2-2m10 2 2-2M9 13h.01M15 13h.01M9 9V7a3 3 0 0 1 6 0v2"></path></svg></span>
-        <p class="eyebrow">Testing now</p>
-        <h2>Android is still in orbit.</h2>
-        <p>Access is invite-only for the moment. Leave the Google Play email you want added to the tester list.</p>
-        <form class="android-form" action="https://formsubmit.co/zandervonn@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New Cosmic Clash Android access request">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="https://zandervonn.github.io/android-access-received.html">
-          <input type="hidden" name="Request" value="Cosmic Clash Android tester access">
-          <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-          <label for="android-google-email">Google Play email</label>
-          <div class="form-row"><input id="android-google-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required><button type="submit">Request access</button></div>
-          <p class="form-note">Used only for tester access. <a href="https://play.google.com/store/apps/details?id=com.AIvonn.TheCosmicClash">Already invited? Open Google Play ↗</a></p>
-        </form>
+        <h2>Play on Android.</h2>
+        <p>Free to play. Never a forced ad.</p>
+        <a class="primary-link" href="https://play.google.com/store/apps/details?id=com.AIvonn.TheCosmicClash">Get it on Google Play <span aria-hidden="true">↗</span></a>
       </article>
       <article id="support" class="access-panel reveal">
         <span class="panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"></path><path d="M8 9h8M8 12h5"></path></svg></span>
